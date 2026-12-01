@@ -1,0 +1,27 @@
+{
+  "id": "Original project work",
+  "author": "Gull studio",
+  "license": "Original project work",
+  "input": "public/assets/cast/swift.glb",
+  "sha256": "1bf20a3162ef4f723455c5d3c5ec657343e5f54311267fec5261a05100f60091",
+  "output": "starling.glb",
+  "dimensions": [
+    1.4254,
+    0.31,
+    1.117
+  ],
+  "sourceClips": {
+    "idle": "idle",
+    "walk": "walk",
+    "run": "run",
+    "work": "work",
+    "sit": "sit",
+    "sleep": "sleep",
+    "flee": "flee",
+    "chase": "chase",
+    "shoo": "shoo",
+    "eat": "eat",
+    "fly": "fly",
+    "dive": "Authored pose using idle"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "Original project work",
+  "author": "Gull studio",
+  "license": "Original project work",
+  "input": "public/assets/cast/fox.glb",
+  "sha256": "b927bf347fde083a6b1bfb1177f7bc4ab270f31a50ac94eaf44a2f780925d5ec",
+  "output": "rat.glb",
+  "dimensions": [
+    0.3073,
+    0.26,
+    1.043
+  ],
+  "sourceClips": {
+    "idle": "idle",
+    "walk": "walk",
+    "run": "run",
+    "work": "work",
+    "sit": "sit",
+    "sleep": "sleep",
+    "flee": "flee",
+    "chase": "chase",
+    "shoo": "shoo",
+    "eat": "eat"
+  }
+}
