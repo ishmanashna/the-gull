@@ -1,0 +1,14 @@
+{
+  "prompt": "One distinct paper flick and rounded wooden tick for a tab change, tactile warm interface effect, clean short and quiet but clearly audible, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 0.7
+  },
+  "date": "2026-12-03T11:38:14.066995+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

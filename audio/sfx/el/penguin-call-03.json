@@ -1,0 +1,14 @@
+{
+  "prompt": "A short penguin call, a clear soft hollow honk followed by one little chirrup, playful warm toy-like animal sound, gentle and clean, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.3
+  },
+  "date": "2026-12-03T11:33:12.757973+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

@@ -1,0 +1,14 @@
+{
+  "prompt": "A seagull settles onto a wooden post, one gentle foot tap, a soft feather shuffle and tiny claw tick, warm clean toy-like game effect, short and quiet, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.2
+  },
+  "date": "2026-12-03T11:31:30.518924+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

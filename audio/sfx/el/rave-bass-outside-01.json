@@ -1,0 +1,14 @@
+{
+  "prompt": "A very distant muted rave beat heard through thick walls, one soft low thump with a faint low-passed pulsing bass tail, no melody or crowd, isolated, no background ambience, silence before and after, dry sound effect.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.4
+  },
+  "date": "2026-12-04T13:53:03.381332+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

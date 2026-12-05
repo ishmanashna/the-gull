@@ -1,0 +1,14 @@
+{
+  "prompt": "Two stronger seagull wing beats, feathered fwump and airy swish with clear rhythm, warm soft-edged toy-like game sound, short, not loud or harsh, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.2
+  },
+  "date": "2026-12-03T11:31:24.540596+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

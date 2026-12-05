@@ -1,0 +1,17 @@
+{
+  "prompt": "A seamless loop of gentle waves lapping against a quiet harbor wall and drawing back, soft water hush and rounded lap, peaceful warm ambience, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T12:00:31.306352+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs",
+  "api_response_cost_headers": {
+    "character-cost": "50"
+  }
+}

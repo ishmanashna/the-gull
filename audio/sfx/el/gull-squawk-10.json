@@ -1,0 +1,14 @@
+{
+  "prompt": "A seagull gives a brief two-part call, low soft croak then a higher squeaky note, friendly warm toy-like game sound, restrained, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.6
+  },
+  "date": "2026-12-03T11:39:30.896352+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

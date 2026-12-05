@@ -1,0 +1,17 @@
+{
+  "prompt": "A seamless loop of distant gentle fairground crowd murmur with soft laughter, footsteps and faint ride motion, no words, warm cozy evening ambience, restrained, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T12:00:17.543205+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs",
+  "api_response_cost_headers": {
+    "character-cost": "50"
+  }
+}

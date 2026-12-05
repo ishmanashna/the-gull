@@ -1,0 +1,14 @@
+{
+  "prompt": "A calm harmless error cue, two rounded wooden notes descending gently, warm clean interface sound, very short and quiet, no buzzer, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 0.7
+  },
+  "date": "2026-12-03T11:46:16.945776+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

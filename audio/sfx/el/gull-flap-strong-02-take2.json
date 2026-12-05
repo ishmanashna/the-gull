@@ -1,0 +1,14 @@
+{
+  "prompt": "A stronger gull wing beat with a clear feathered fwump and airy swish, warm soft-edged toy-like effect, present and short, no harsh transient, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.0
+  },
+  "date": "2026-12-03T11:38:39.744433+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

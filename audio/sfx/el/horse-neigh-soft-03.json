@@ -1,0 +1,14 @@
+{
+  "prompt": "A horse gives a gentle breathy whinny, warm rising note that fades naturally, friendly and soft for a cozy game, no sharpness, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.7
+  },
+  "date": "2026-12-03T11:47:18.207556+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

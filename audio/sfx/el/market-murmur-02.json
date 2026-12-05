@@ -1,0 +1,14 @@
+{
+  "prompt": "A seamless loop of a calm seaside market crowd, soft layered indistinct conversations, footsteps and faint stall activity, no intelligible words, warm clean ambience, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T11:46:37.041375+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

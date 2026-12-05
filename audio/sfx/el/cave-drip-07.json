@@ -1,0 +1,14 @@
+{
+  "prompt": "A single large, clear water droplet makes a strong sharp stone plink in a small cave. Make the droplet up-front, bright, crisp, and clearly audible, with a brief hollow 400 millisecond decay so the sound is easy to hear. Isolated, no background, no ambience, silence before and after, dry sound effect.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 2.0
+  },
+  "date": "2026-12-04T20:15:55.311720+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

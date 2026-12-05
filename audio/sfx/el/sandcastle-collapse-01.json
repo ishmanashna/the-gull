@@ -1,0 +1,14 @@
+{
+  "prompt": "A small sandcastle crumbles and collapses onto a beach, soft dry sandy shushing crumble followed by a few grains, gentle and playful, isolated, no background, no ambience, silence before and after, dry sound effect.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.4
+  },
+  "date": "2026-12-04T13:38:32.924199+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

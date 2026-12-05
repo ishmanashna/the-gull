@@ -1,0 +1,14 @@
+{
+  "prompt": "A seamless quiet cave air loop, a soft broad subterranean hush with faint distant water resonance and gentle natural room tone, no distinct drip events, calm and unobtrusive, seamless loop, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 8.0
+  },
+  "date": "2026-12-04T13:50:13.003846+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

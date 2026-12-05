@@ -1,0 +1,14 @@
+{
+  "prompt": "A seamless loop of a small clear river flowing over smooth stones, gentle burble and soft ripples, calm warm natural ambience, no birds, restrained volume, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T11:26:24.665123+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

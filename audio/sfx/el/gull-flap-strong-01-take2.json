@@ -1,0 +1,14 @@
+{
+  "prompt": "A single close seagull wing beat with a definite feathered fwump and short airy swish, warm soft-edged game sound, distinctly audible under gentle music but never loud, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.0
+  },
+  "date": "2026-12-03T11:44:03.994532+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

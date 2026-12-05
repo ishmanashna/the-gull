@@ -1,0 +1,14 @@
+{
+  "prompt": "A clear strong seagull wing flap, a close feathered fwump with a distinct but soft airy swish, warm and clean toy-like game sound, crisp enough to read under music but never harsh, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 0.9
+  },
+  "date": "2026-12-03T11:36:58.048711+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

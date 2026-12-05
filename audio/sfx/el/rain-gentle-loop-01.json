@@ -1,0 +1,14 @@
+{
+  "prompt": "A seamless loop of gentle rain pattering on a seaside roof and nearby pavement, fine soft droplets, clean cozy ambience, no thunder, restrained volume, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T11:30:00.923803+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

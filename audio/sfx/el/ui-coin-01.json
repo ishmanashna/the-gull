@@ -1,0 +1,14 @@
+{
+  "prompt": "A single small polished coin chime, warm bright metallic ping with a soft rounded tail, friendly toy-like game sound, short and restrained, no harsh ringing, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 0.8
+  },
+  "date": "2026-12-03T11:36:08.709662+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

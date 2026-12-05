@@ -1,0 +1,14 @@
+{
+  "prompt": "A sharply audible bright water drop smacks a hard flat slate rock, clear plink with a quick lively tiny ring. Make the droplet the prominent close sound at a strong medium level. Isolated, no background, no ambience, silence before and after, dry sound effect.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.5
+  },
+  "date": "2026-12-04T20:13:57.784799+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

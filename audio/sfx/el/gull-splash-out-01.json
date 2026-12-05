@@ -1,0 +1,14 @@
+{
+  "prompt": "A small seagull paddles and rises out of calm water, a light wet plip, tiny drips and soft feather shake, clean warm toy-like game sound, short, gentle volume, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.2
+  },
+  "date": "2026-12-03T11:29:10.716111+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

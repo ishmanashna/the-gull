@@ -1,0 +1,14 @@
+{
+  "prompt": "Another small gull-sized water entry, a rounded ploop with a gentle fan of droplets and soft ripples, clean warm game sound, short and restrained, no loud crashing splash, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.1
+  },
+  "date": "2026-12-03T11:32:04.538487+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

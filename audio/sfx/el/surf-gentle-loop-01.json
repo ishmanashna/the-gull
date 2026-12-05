@@ -1,0 +1,14 @@
+{
+  "prompt": "A seamless loop of small gentle waves washing onto a quiet beach and receding, soft foamy hiss and rounded lap, peaceful warm ambience, restrained volume, no music.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 5.0
+  },
+  "date": "2026-12-03T11:26:20.208718+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}

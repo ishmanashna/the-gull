@@ -1,0 +1,14 @@
+{
+  "prompt": "One clear water droplet falls and strikes a stone in a quiet cave, a distinct bright plink with a short rounded stone resonance that fades to silence, isolated, no background, no ambience, silence before and after, dry sound effect.",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": false,
+    "duration_seconds": 1.2
+  },
+  "date": "2026-12-04T13:46:20.213340+00:00",
+  "request_id": null,
+  "license": "ElevenLabs free plan: non-commercial, attribution required",
+  "attribution": "Generated with ElevenLabs"
+}
