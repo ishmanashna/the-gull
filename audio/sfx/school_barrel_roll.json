@@ -1,0 +1,12 @@
+{
+  "text": "Barrel roll! Move it!",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-23T04:03:53.250742+00:00",
+  "request_id": "CRCyMextARdMM6nNRHtH",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}

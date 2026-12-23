@@ -1,17 +1,19 @@
 The Gull Who Went Everywhere
-Version 1.8 (Windows web playtest)
+Version 1.9 (Windows web playtest)
 
-What's new since 1.7.2:
-- The title screen is the live world, and loading starts the moment the page opens.
-- New menus, settings, Gull Book and music library, all in one look.
-- A new HUD: the compass with a fan of flap feathers, a real chart with a pin, and controls you can read.
-- Flight: lift you can see and ride, wind that changes, the flip, a ring that means it, and gulls circling in thermals.
-- Swimming that works, and a world under the water: sand, rocks and kelp near the coasts.
-- Night you can see: blue moonlit ground and a path of moonlight on the sea.
-- Every gull action has a sound, with ambience by place. Squawk, and birds answer.
-- A real train on its rails, animals where they belong, Petit Paris whole when you arrive, islands you can read from
-  far away, and the church bell in town (peck it).
-- Fixes: the giant grey wall at the harbour, glitches all over, smoother streaming and a shorter title freeze.
+What's new since 1.8:
+- A new first minute: you start on the pier in clear morning light, with the harbour in front of you.
+- New mountains with snow, rock faces and a glacier, and a volcano that erupts every third night.
+- The river runs from the glacier to the sea. Beaches and shores curve, and the sea has new waves.
+- Bigger clouds you can fly to, and a new night sky.
+- A rave in a sea cave, after dark. Look for the coloured light on the south coast.
+- A circus in a big top at the fair, with a clown and a full house.
+- Flight school in Farm Valley: four tricks to learn, a grumpy instructor with a hat worth stealing, and a red
+  biplane you can ride.
+- Petit Paris: a mouse bistro, mice on the pavements and lit shop windows.
+- An ice sled run down Blockhorn, and three parts to find for a fish weathervane on Bric-a-Brac.
+- A tidier Gull Book, with a picture for every item, and a round map that shows the real coast.
+- Shops, police, seabirds and the sky whale all look and behave better.
 
 Keep these files together. Double-click PLAY.bat and choose New game when the title appears in your default browser.
 The launcher uses Windows PowerShell. You don't need Python or Node.
@@ -34,4 +36,4 @@ Photos: P saves a playtest photo without pausing. The first time, pick a folder 
 saves there by itself. Each photo comes with a .json file holding where you were, the time, the weather, the frame rate
 and your whole game, so a moment can be loaded back exactly. O opens Photo mode.
 
-Known: after the title appears, the game can stall for about 3 seconds once.
+Known: the game can stall for about a second once, at the first take-off. Arriving at a new island can also hitch.

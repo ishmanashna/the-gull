@@ -1,0 +1,12 @@
+{
+  "text": "Stoop! Skim the grass!",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-23T04:05:10.745573+00:00",
+  "request_id": "HhONb75q0egMXFWIITcX",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}

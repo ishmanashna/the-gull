@@ -1,0 +1,12 @@
+{
+  "text": "Not bad, maggot gull.",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-23T04:05:47.373184+00:00",
+  "request_id": "ul0t4EdIxx1vZNmxXSpJ",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}

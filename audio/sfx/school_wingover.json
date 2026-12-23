@@ -1,0 +1,12 @@
+{
+  "text": "Wingover! Turn on a feather!",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-23T04:04:57.149992+00:00",
+  "request_id": "fmM1eMXHNK8TFRpdaoSk",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}

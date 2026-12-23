@@ -1,0 +1,12 @@
+{
+  "text": "Give me back my hat!",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-23T04:06:28.691786+00:00",
+  "request_id": "OYGDU2B6cpqWqVyL1mqM",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}

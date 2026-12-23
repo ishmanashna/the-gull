@@ -1,0 +1,14 @@
+{
+  "prompt": "Vintage red biplane radial piston engine flying past steadily, warm cheerful putt-putt propeller drone, constant level, seamless, no music, no voices",
+  "voice": null,
+  "model": "eleven_text_to_sound_v3",
+  "settings": {
+    "output_format": "mp3_44100_128",
+    "loop": true,
+    "duration_seconds": 4.0
+  },
+  "date": "2026-12-23T06:16:24.785224+00:00",
+  "request_id": null,
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs"
+}
