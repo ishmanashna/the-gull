@@ -1,7 +1,8 @@
 The Gull Who Went Everywhere
-Version 1.10.1 (Windows web playtest)
+Version 1.10.2 (Windows web playtest)
 
 What's new since 1.10:
+- Stepping off the edge of the pier no longer throws the view high above the harbour.
 - The Nest page in the Gull Book draws the souvenirs you miss in pencil. Press one to pin where it waits.
 - When the gull wishes for an island on the chart, press the wish to pin it.
 - The controls card is smaller, so you see more of the harbour when you start.
