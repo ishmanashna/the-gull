@@ -1,5 +1,10 @@
 The Gull Who Went Everywhere
-Version 1.10 (Windows web playtest)
+Version 1.10.1 (Windows web playtest)
+
+What's new since 1.10:
+- The Nest page in the Gull Book draws the souvenirs you miss in pencil. Press one to pin where it waits.
+- When the gull wishes for an island on the chart, press the wish to pin it.
+- The controls card is smaller, so you see more of the harbour when you start.
 
 What's new since 1.9:
 - Lunch in the first minute: an angler on the pier has chips. Take them. Coins show on screen, and finding new
