@@ -1,8 +1,8 @@
 {
-  "version": "1.9",
+  "version": "1.10",
   "title": "The Gull Who Went Everywhere",
   "platform": "web",
-  "commit": "9fc9d6932278723363e07f6bd7e14a5ce4509109",
+  "commit": "cc41ace1b356132f810aa6f033041928da0c05a0",
   "viteMode": "snapshot",
   "entry": "."
 }

@@ -1,19 +1,24 @@
 The Gull Who Went Everywhere
-Version 1.9 (Windows web playtest)
+Version 1.10 (Windows web playtest)
 
-What's new since 1.8:
-- A new first minute: you start on the pier in clear morning light, with the harbour in front of you.
-- New mountains with snow, rock faces and a glacier, and a volcano that erupts every third night.
-- The river runs from the glacier to the sea. Beaches and shores curve, and the sea has new waves.
-- Bigger clouds you can fly to, and a new night sky.
-- A rave in a sea cave, after dark. Look for the coloured light on the south coast.
-- A circus in a big top at the fair, with a clown and a full house.
-- Flight school in Farm Valley: four tricks to learn, a grumpy instructor with a hat worth stealing, and a red
-  biplane you can ride.
-- Petit Paris: a mouse bistro, mice on the pavements and lit shop windows.
-- An ice sled run down Blockhorn, and three parts to find for a fish weathervane on Bric-a-Brac.
-- A tidier Gull Book, with a picture for every item, and a round map that shows the real coast.
-- Shops, police, seabirds and the sky whale all look and behave better.
+What's new since 1.9:
+- Lunch in the first minute: an angler on the pier has chips. Take them. Coins show on screen, and finding new
+  places pays.
+- New places on the home island: a castle and a battlefield, a mansion with a garden party, a chapel with a graveyard,
+  a stadium, a drive-in cinema, a quarry, a golf club, a lake restaurant, a boardwalk and a colossus.
+- New places offshore: an abbey, a power station, a prison island and a reef with a wreck.
+- A Wild West town, Tin Cup, with a saloon, poker and a train that takes you there.
+- A liner and a freighter to land on, and a launch you can steer.
+- The fair has rides you can sit on, a duck game, things to steal and lights at night.
+- The south coast has layered cliffs, villages and a bay. The sea has lost its woven pattern.
+- The Gull Book keeps a diary in the gull's own words, with sketches.
+- The world is all there from the first moment you see it: the real town from far away, one clean shoreline, rivers and
+  sea in one sheet of water, railways on real viaducts.
+- A full stadium, more to steal and wear, and people who notice: a hat on your head gets a comment.
+- Reaching a new place turns the camera towards it, with your gull always in the picture.
+- New game answers at once. If the graphics card drops the picture, the game brings it back where you were.
+- Weather at last: fog, rain, rainbows and storms you can fly into. Nights with lit towns and a moon path on the sea.
+- The game runs lighter than 1.9 and stops for loading far less.
 
 Keep these files together. Double-click PLAY.bat and choose New game when the title appears in your default browser.
 The launcher uses Windows PowerShell. You don't need Python or Node.
@@ -36,4 +41,4 @@ Photos: P saves a playtest photo without pausing. The first time, pick a folder 
 saves there by itself. Each photo comes with a .json file holding where you were, the time, the weather, the frame rate
 and your whole game, so a moment can be loaded back exactly. O opens Photo mode.
 
-Known: the game can stall for about a second once, at the first take-off. Arriving at a new island can also hitch.
+Known: the game can stop for up to a second just after New game, and hitch on arriving at an island on a slow computer.
