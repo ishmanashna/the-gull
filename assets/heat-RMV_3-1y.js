@@ -1,0 +1,1 @@
+import{aB as t}from"./session-5_0ovRM9.js";import"./saves-C4oSAx27.js";import"./index-CGQf4sJy.js";import"./three-renderer-Tr0YbR2y.js";import"./three.core-CYXtygng.js";import"./settings-D3pz5ACa.js";import"./table-CPoPTZgw.js";import"./credits-page-BF3n7FIF.js";import"./modules-BL41yC-l.js";const l={initialState:()=>t(),mount:()=>()=>{}};export{l as feature};

@@ -1,30 +1,24 @@
 The Gull Who Went Everywhere
-Version 1.10.2 (Windows web playtest)
+Version 1.11 (Windows web playtest)
 
-What's new since 1.10:
-- Stepping off the edge of the pier no longer throws the view high above the harbour.
-- The Nest page in the Gull Book draws the souvenirs you miss in pencil. Press one to pin where it waits.
-- When the gull wishes for an island on the chart, press the wish to pin it.
-- The controls card is smaller, so you see more of the harbour when you start.
-
-What's new since 1.9:
-- Lunch in the first minute: an angler on the pier has chips. Take them. Coins show on screen, and finding new
-  places pays.
-- New places on the home island: a castle and a battlefield, a mansion with a garden party, a chapel with a graveyard,
-  a stadium, a drive-in cinema, a quarry, a golf club, a lake restaurant, a boardwalk and a colossus.
-- New places offshore: an abbey, a power station, a prison island and a reef with a wreck.
-- A Wild West town, Tin Cup, with a saloon, poker and a train that takes you there.
-- A liner and a freighter to land on, and a launch you can steer.
-- The fair has rides you can sit on, a duck game, things to steal and lights at night.
-- The south coast has layered cliffs, villages and a bay. The sea has lost its woven pattern.
-- The Gull Book keeps a diary in the gull's own words, with sketches.
-- The world is all there from the first moment you see it: the real town from far away, one clean shoreline, rivers and
-  sea in one sheet of water, railways on real viaducts.
-- A full stadium, more to steal and wear, and people who notice: a hat on your head gets a comment.
-- Reaching a new place turns the camera towards it, with your gull always in the picture.
-- New game answers at once. If the graphics card drops the picture, the game brings it back where you were.
-- Weather at last: fog, rain, rainbows and storms you can fly into. Nights with lit towns and a moon path on the sea.
-- The game runs lighter than 1.9 and stops for loading far less.
+What's new since 1.10: the island is alive
+- The harbour is a working market: stalls you can raid and topple, spills that slide down the street, dogs that follow
+  the sausages, pigeons that take off together, two ladies who argue every day, a wedding that loses its rings.
+- Vans, bicycles, carts and a bus that climbs the hill. Cause a traffic jam, or ride on the roof.
+- The town remembers. Pranks are talked about in the next street, and the wanted poster gets a better likeness each time.
+- The hill town has real streets that follow the slope, with doorsteps, gardens and a wash house.
+- New light through the whole day: golden evenings, windows that come on one by one, wet streets that mirror the harbour.
+- Storms with a waterspout, sea fog in the morning, double rainbows, northern lights you can fly under.
+- A chalk headland with sea arches, a glowing cave and nesting birds. A cove with bathers and sand castles to ruin.
+- A farm valley with a harvest, a village fete and a lantern dance.
+- Stealing feels better: the gull locks on, snaps, and carries things by their weight.
+- The outer islands each became something of their own. Petit Paris has a life behind every window and a waiters' race
+  you can wreck. Vitrail is stained glass with a cathedral and an organ. Papier is a pop-up book, and there you are a
+  paper gull. In Pointille you leave brush strokes in the air. Blockhorn has a glacier that breaks and a quarry. Las Salinas has a salt castle and
+  flamingos that copy you. Keel launches a ship. The fair has a shadow theatre, Bric-a-Brac a marble run.
+- Loading takes a third of the time, and opening the Gull Book no longer stops the game for long.
+- The list of controls folds away after a while. Press C to bring it back.
+- Outer islands show their real shape from much further out.
 
 Keep these files together. Double-click PLAY.bat and choose New game when the title appears in your default browser.
 The launcher uses Windows PowerShell. You don't need Python or Node.
